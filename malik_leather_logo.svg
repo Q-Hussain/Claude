@@ -1,108 +1,110 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
   <defs>
     <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#c9a96e;stop-opacity:1" />
       <stop offset="50%" style="stop-color:#DAA520;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b6914;stop-opacity:1" />
     </linearGradient>
     <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a3d2b;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0d2218;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#221910;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#150f08;stop-opacity:1" />
     </linearGradient>
     <filter id="engrave">
-      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000" flood-opacity="0.5"/>
+      <feDropShadow dx="1" dy="1" stdDeviation="1" flood-color="#000" flood-opacity="0.6"/>
     </filter>
     <filter id="glow">
-      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#DAA520" flood-opacity="0.4"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#c9a96e" flood-opacity="0.35"/>
     </filter>
   </defs>
 
-  <!-- Outer shield border (gold) -->
+  <!-- Outer shield border (antique gold) -->
   <path d="M200,18 L370,80 L370,260 Q370,400 200,482 Q30,400 30,260 L30,80 Z"
         fill="url(#goldGrad)" filter="url(#glow)"/>
 
-  <!-- Inner shield (dark green) -->
+  <!-- Inner shield (midnight hide dark) -->
   <path d="M200,34 L354,90 L354,258 Q354,386 200,462 Q46,386 46,258 L46,90 Z"
         fill="url(#shieldGrad)"/>
 
   <!-- Inner gold border line -->
   <path d="M200,50 L340,102 L340,256 Q340,372 200,444 Q60,372 60,256 L60,102 Z"
-        fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+        fill="none" stroke="#c9a96e" stroke-width="1.5"/>
 
-  <!-- Top decorative banner -->
-  <rect x="110" y="88" width="180" height="30" rx="4" fill="url(#goldGrad)"/>
-  <text x="200" y="109" text-anchor="middle" font-family="Georgia, serif"
-        font-size="13" font-weight="bold" fill="#0d2218" letter-spacing="3">SINCE 1995</text>
+  <!-- Second inner border line -->
+  <path d="M200,58 L332,108 L332,255 Q332,364 200,434 Q68,364 68,255 L68,108 Z"
+        fill="none" stroke="#3d2f1e" stroke-width="0.6"/>
 
-  <!-- Needle (left tool) -->
-  <g filter="url(#engrave)" transform="rotate(-30, 120, 200)">
-    <line x1="120" y1="155" x2="120" y2="255" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
-    <ellipse cx="120" cy="165" rx="5" ry="9" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
-    <line x1="118" y1="170" x2="122" y2="170" stroke="url(#goldGrad)" stroke-width="1.5"/>
-    <polygon points="120,255 116,245 124,245" fill="url(#goldGrad)"/>
+  <!-- Top banner -->
+  <rect x="112" y="88" width="176" height="28" rx="3" fill="url(#goldGrad)"/>
+  <text x="200" y="107" text-anchor="middle" font-family="Georgia, serif"
+        font-size="11" font-weight="bold" fill="#150f08" letter-spacing="3">EST. 2025 · KARACHI</text>
+
+  <!-- Needle left -->
+  <g transform="rotate(-28, 118, 200)">
+    <line x1="118" y1="158" x2="118" y2="252" stroke="#c9a96e" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="118" cy="168" rx="5" ry="9" fill="none" stroke="#c9a96e" stroke-width="2"/>
+    <line x1="116" y1="172" x2="120" y2="172" stroke="#c9a96e" stroke-width="1.5"/>
+    <polygon points="118,252 114,242 122,242" fill="#c9a96e"/>
   </g>
 
-  <!-- Thread spool (center decoration) -->
-  <ellipse cx="200" cy="185" rx="28" ry="12" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
-  <rect x="172" y="173" width="56" height="24" rx="3" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
-  <ellipse cx="200" cy="197" rx="28" ry="12" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
-  <!-- Thread lines on spool -->
-  <line x1="183" y1="173" x2="183" y2="197" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
-  <line x1="192" y1="173" x2="192" y2="197" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
-  <line x1="200" y1="173" x2="200" y2="197" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
-  <line x1="208" y1="173" x2="208" y2="197" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
-  <line x1="217" y1="173" x2="217" y2="197" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
+  <!-- Thread spool center -->
+  <ellipse cx="200" cy="183" rx="26" ry="11" fill="none" stroke="#c9a96e" stroke-width="1.8"/>
+  <rect x="174" y="172" width="52" height="22" rx="3" fill="none" stroke="#c9a96e" stroke-width="1.8"/>
+  <ellipse cx="200" cy="194" rx="26" ry="11" fill="none" stroke="#c9a96e" stroke-width="1.8"/>
+  <line x1="184" y1="172" x2="184" y2="194" stroke="#c9a96e" stroke-width="0.9" opacity="0.6"/>
+  <line x1="192" y1="172" x2="192" y2="194" stroke="#c9a96e" stroke-width="0.9" opacity="0.6"/>
+  <line x1="200" y1="172" x2="200" y2="194" stroke="#c9a96e" stroke-width="0.9" opacity="0.6"/>
+  <line x1="208" y1="172" x2="208" y2="194" stroke="#c9a96e" stroke-width="0.9" opacity="0.6"/>
+  <line x1="216" y1="172" x2="216" y2="194" stroke="#c9a96e" stroke-width="0.9" opacity="0.6"/>
 
-  <!-- Hide/leather outline (right side) -->
-  <g filter="url(#engrave)" transform="rotate(30, 280, 200)">
-    <line x1="280" y1="155" x2="280" y2="255" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
-    <ellipse cx="280" cy="165" rx="5" ry="9" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
-    <line x1="278" y1="170" x2="282" y2="170" stroke="url(#goldGrad)" stroke-width="1.5"/>
-    <polygon points="280,255 276,245 284,245" fill="url(#goldGrad)"/>
+  <!-- Needle right -->
+  <g transform="rotate(28, 282, 200)">
+    <line x1="282" y1="158" x2="282" y2="252" stroke="#c9a96e" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="282" cy="168" rx="5" ry="9" fill="none" stroke="#c9a96e" stroke-width="2"/>
+    <line x1="280" y1="172" x2="284" y2="172" stroke="#c9a96e" stroke-width="1.5"/>
+    <polygon points="282,252 278,242 286,242" fill="#c9a96e"/>
   </g>
 
-  <!-- Leather hide silhouette in center below spool -->
-  <path d="M165,215 Q155,210 158,222 Q150,228 160,235 Q155,245 165,248 Q175,258 200,255 Q225,258 235,248 Q245,245 240,235 Q250,228 242,222 Q245,210 235,215 Q225,205 200,208 Q175,205 165,215 Z"
-        fill="none" stroke="url(#goldGrad)" stroke-width="1.8" opacity="0.9"/>
-  <!-- hide texture lines -->
-  <line x1="185" y1="218" x2="215" y2="218" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
-  <line x1="180" y1="228" x2="220" y2="228" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
-  <line x1="183" y1="238" x2="217" y2="238" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
-  <line x1="190" y1="248" x2="210" y2="248" stroke="url(#goldGrad)" stroke-width="1" opacity="0.5"/>
+  <!-- Leather hide silhouette -->
+  <path d="M165,212 Q155,207 158,219 Q150,225 160,232 Q155,242 165,245 Q175,255 200,252 Q225,255 235,245 Q245,242 240,232 Q250,225 242,219 Q245,207 235,212 Q225,202 200,205 Q175,202 165,212 Z"
+        fill="none" stroke="#c9a96e" stroke-width="1.6" opacity="0.85"/>
+  <line x1="185" y1="215" x2="215" y2="215" stroke="#c9a96e" stroke-width="0.9" opacity="0.45"/>
+  <line x1="180" y1="225" x2="220" y2="225" stroke="#c9a96e" stroke-width="0.9" opacity="0.45"/>
+  <line x1="183" y1="235" x2="217" y2="235" stroke="#c9a96e" stroke-width="0.9" opacity="0.45"/>
+  <line x1="190" y1="244" x2="210" y2="244" stroke="#c9a96e" stroke-width="0.9" opacity="0.45"/>
 
-  <!-- Decorative horizontal divider -->
-  <line x1="80" y1="270" x2="320" y2="270" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.8"/>
-  <circle cx="200" cy="270" r="4" fill="url(#goldGrad)"/>
-  <circle cx="80" cy="270" r="3" fill="url(#goldGrad)"/>
-  <circle cx="320" cy="270" r="3" fill="url(#goldGrad)"/>
+  <!-- Horizontal divider -->
+  <line x1="82" y1="268" x2="318" y2="268" stroke="#c9a96e" stroke-width="1.2" opacity="0.7"/>
+  <circle cx="200" cy="268" r="4" fill="#c9a96e"/>
+  <circle cx="82"  cy="268" r="3" fill="#8b6914"/>
+  <circle cx="318" cy="268" r="3" fill="#8b6914"/>
 
-  <!-- Main brand name MALIK -->
-  <text x="200" y="320" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', serif"
-        font-size="52" font-weight="bold"
-        fill="url(#goldGrad)" filter="url(#engrave)"
-        letter-spacing="6">MALIK</text>
+  <!-- Main monogram S·M -->
+  <text x="200" y="322" text-anchor="middle"
+        font-family="'Cormorant Garamond', Georgia, serif"
+        font-size="68" font-weight="400"
+        fill="#c9a96e" filter="url(#engrave)"
+        letter-spacing="4">S·M</text>
 
-  <!-- Subtitle -->
+  <!-- Brand name line -->
   <text x="200" y="348" text-anchor="middle"
-        font-family="Georgia, serif"
-        font-size="13" fill="url(#goldGrad)" letter-spacing="5" opacity="0.9">LEATHER</text>
+        font-family="'Cormorant Garamond', Georgia, serif"
+        font-size="13" font-weight="300"
+        fill="#c9a96e" letter-spacing="5">LEATHER &amp; CO.</text>
 
-  <!-- Bottom decorative line -->
-  <line x1="100" y1="360" x2="300" y2="360" stroke="url(#goldGrad)" stroke-width="1" opacity="0.7"/>
+  <!-- Thin divider line -->
+  <line x1="100" y1="358" x2="300" y2="358" stroke="#3d2f1e" stroke-width="0.8"/>
 
-  <!-- Bottom tagline -->
-  <text x="200" y="390" text-anchor="middle"
-        font-family="Georgia, serif"
-        font-size="10" fill="url(#goldGrad)" letter-spacing="2" opacity="0.8">HANDCRAFTED WITH PRIDE</text>
+  <!-- Tagline -->
+  <text x="200" y="382" text-anchor="middle"
+        font-family="'Cormorant Garamond', Georgia, serif"
+        font-size="11" font-style="italic" font-weight="300"
+        fill="#8b6914" letter-spacing="1.5">Where Every Stitch Tells a Story</text>
 
-  <!-- Corner ornaments inside shield -->
-  <!-- Top left flourish -->
-  <path d="M80,130 Q90,120 100,130 Q90,140 80,130" fill="url(#goldGrad)" opacity="0.7"/>
-  <!-- Top right flourish -->
-  <path d="M320,130 Q310,120 300,130 Q310,140 320,130" fill="url(#goldGrad)" opacity="0.7"/>
+  <!-- Corner ornaments -->
+  <path d="M82,128 Q92,118 102,128 Q92,138 82,128" fill="#c9a96e" opacity="0.6"/>
+  <path d="M318,128 Q308,118 298,128 Q308,138 318,128" fill="#c9a96e" opacity="0.6"/>
 
-  <!-- Outer shadow/depth effect -->
+  <!-- Outer edge depth -->
   <path d="M200,18 L370,80 L370,260 Q370,400 200,482 Q30,400 30,260 L30,80 Z"
-        fill="none" stroke="#8B6914" stroke-width="1" opacity="0.5"/>
+        fill="none" stroke="#8b6914" stroke-width="0.8" opacity="0.4"/>
 </svg>

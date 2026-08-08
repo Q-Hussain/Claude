@@ -12,9 +12,9 @@ written for someone coming from a .NET / ASP.NET background.
 ## Getting started
 
 ```bash
-npm install
-npx prisma migrate dev   # creates dev.db and applies the schema (already done once)
-npm run dev
+npm install       # also runs `prisma generate`
+cp .env.example .env
+npm run dev        # also runs `prisma migrate deploy`, creating dev.db on first run
 ```
 
 Open [http://localhost:3000](http://localhost:3000). Add, complete, filter, and
